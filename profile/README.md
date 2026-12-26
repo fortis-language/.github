@@ -21,9 +21,3 @@
     <img alt="License: MIT or Apache-2.0" src="https://img.shields.io/badge/License-MIT%20%2F%20Apache--2.0-241820?style=for-the-badge">
   </a>
 </p>
-
-## Links
-
-- **Compiler & Standard Library:** [`fortis-language/fortis`](https://github.com/fortis-language/fortis)
-- **Community (Discord):** [`discord.gg/AxTqU6cd`](https://discord.gg/AxTqU6cd) — discuss language design, compiler internals, and formal verification
-- **Contributing & License:** [`CONTRIBUTING.md`](https://github.com/fortis-language/fortis/blob/main/CONTRIBUTING.md), [`MIT`](https://github.com/fortis-language/fortis/blob/main/LICENSE-MIT) OR [`Apache-2.0`](https://github.com/fortis-language/fortis/blob/main/LICENSE-APACHE) + [`CLA.md`](https://github.com/fortis-language/fortis/blob/main/CLA.md)
