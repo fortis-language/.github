@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/AxTqU6cd">
+  <a href="https://discord.gg/gCNUeMjNHj">
     <img alt="Join Fortis on Discord" src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white">
   </a>
   <a href="https://github.com/fortis-language/fortis">
