@@ -14,6 +14,9 @@
   <a href="https://discord.gg/gCNUeMjNHj">
     <img alt="Join Fortis on Discord" src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white">
   </a>
+  <a href="https://www.reddit.com/r/fortis_language/">
+    <img alt="Join r/fortis_language on Reddit" src="https://img.shields.io/badge/Reddit-r%2Ffortis__language-FF4500?style=for-the-badge&amp;logo=reddit&amp;logoColor=white">
+  </a>
   <a href="https://github.com/fortis-language/fortis">
     <img alt="Fortis Compiler on GitHub" src="https://img.shields.io/badge/Fortis-Compiler-941242?style=for-the-badge&amp;logo=github&amp;logoColor=white">
   </a>
